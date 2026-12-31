@@ -21,7 +21,7 @@ class LayoutScreen extends StatelessWidget {
               '${LayoutCubit.get(context).Titles[LayoutCubit.get(context).CurrentIndex]}',
               style: const TextStyle(
                   color: Colors.black,
-                  fontSize: 40,
+                  fontSize: 24,
                   fontWeight: FontWeight.w800),
             ),
             centerTitle: true,

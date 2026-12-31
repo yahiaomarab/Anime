@@ -9,13 +9,13 @@ class GettingSingleQuote extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return BlocProvider(
-      create: (context) => AppCubit()
+      create: (context) => Api_Cubit()
         ..getRequest(context),
-      child: BlocConsumer<AppCubit, AppStates>(
+      child: BlocConsumer<Api_Cubit, api_States>(
         listener: (context, state) {},
         builder: (context, state) {
           return Scaffold(
-            body: Item(context,AppCubit.get(context).quoteModel!),
+            body: Item(context,Api_Cubit.get(context).quoteModel!),
           );
         },
       ),

@@ -1,5 +1,5 @@
-import 'package:anime/Data/Models/QuoteModel.dart';
-import 'package:anime/Data/data_resource/api_service.dart';
+import 'package:anime/data/Models/QuoteModel.dart';
+import 'package:anime/data/data_resource/api_service.dart';
 import 'package:anime/api_Constants.dart';
 
 class QuoteRepository

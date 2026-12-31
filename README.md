@@ -31,7 +31,7 @@ flutter test
 
 ## Status
 
-Learning / archived project (2023) — API-handling practice. Not run in this pass: `pubspec.yaml` pins Dart `>=2.18.6 <3.0.0` (flutter_bloc 7), so it needs a dependency/SDK modernisation before it can build on current Flutter; the live API it consumed in 2023 is also unverified. No screenshot is shown because the app was not run.
+Learning / archived project (2023) — API-handling practice. Modernised and verified 2026-12-31 on current Flutter: Dart SDK constraint raised to `>=3.0.0 <4.0.0`, dependencies bumped (flutter_bloc 9, dio 5), case-sensitive import paths and cubit naming fixed, `flutter analyze` reports 0 errors, the smoke test passes and the home screen was rendered and screenshot-verified locally. The 2023 quotes API it consumed appears unavailable, so the app now shows a clear loading/error state instead of a blank list.
 ---
 
-**Author:** [Yahia Omar](https://github.com/yahiaomarab) — Flutter & Applied AI Engineer
+**Author:** [Yahia Omar](https://github.com/yahiaomarab) — Flutter & Applied AI Engineer · [LinkedIn](https://www.linkedin.com/in/yahia-omar-019b70238/)

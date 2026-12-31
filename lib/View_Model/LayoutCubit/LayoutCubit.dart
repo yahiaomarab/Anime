@@ -16,8 +16,8 @@ class LayoutCubit extends Cubit<LayoutStates> {
     GettingSingleQuote(),
   ];
   List<String> Titles = [
-    'GettingTenQuoteBytitle',
-    'GettingSingleQuote',
+    'Ten Quotes',
+    'Single Quote',
   ];
 
   changeBottomNav(index) {

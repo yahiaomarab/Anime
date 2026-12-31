@@ -1,8 +1,8 @@
-import 'package:anime/Data/data_resource/api_service.dart';
-import 'package:anime/Data/repositories/quote_Repositories.dart';
+import 'package:anime/data/data_resource/api_service.dart';
+import 'package:anime/data/repositories/quote_Repositories.dart';
 import 'package:anime/View_Model/LayoutCubit/LayoutCubit.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import '../../Data/Model/QuoteModel.dart';
+import '../../data/Models/QuoteModel.dart';
 import 'api_States.dart';
 
 class Api_Cubit extends Cubit<api_States> {
@@ -32,12 +32,21 @@ class Api_Cubit extends Cubit<api_States> {
   }
 
   _getListOfQuotes() async {
-    quotes = await quoteRepository.getTenRandomQuote() as List<QuoteModel>;
-    emit(GettingTenRandomTitleDataSuccessState());
+    try {
+      quotes = await quoteRepository.getTenRandomQuote() as List<QuoteModel>;
+      emit(GettingTenRandomTitleDataSuccessState());
+    } catch (error) {
+      emit(GettingRandomTitleDataErorrState(error.toString()));
+    }
   }
 
   _getOnlySpaceficQuote() async {
-    quoteModel = await quoteRepository.getRandomQuoteByTitle(title: 'naruto');
-    emit(GettingRandomTitleDataSuccessState());
+    try {
+      quoteModel =
+          await quoteRepository.getRandomQuoteByTitle(title: 'naruto');
+      emit(GettingRandomTitleDataSuccessState());
+    } catch (error) {
+      emit(GettingRandomTitleDataErorrState(error.toString()));
+    }
   }
 }

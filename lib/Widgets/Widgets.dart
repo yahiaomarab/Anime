@@ -1,7 +1,7 @@
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 
-import '../Data/Model/QuoteModel.dart';
+import '../data/Models/QuoteModel.dart';
 
 Widget Item(context, QuoteModel model) {
   return Container(
